@@ -124,3 +124,50 @@ To see the main control's strongest results:
 SELECT feature, body, cell, observed, ROUND(control_mean, 1) AS expected, ROUND(z, 2) AS z, q
 FROM scan_cells WHERE control = 'sunrise_matched' ORDER BY p LIMIT 20;
 ```
+
+---
+
+# Step 3b: David's hypotheses
+
+The three hypotheses, with their orbs, sectors, national charts and pass rule, were written down and committed (`plan/hypotheses.md`, commit `1273c2d`) before any of them was computed. Code: `code/test_hypotheses.py`. Results: `hypotheses.csv` and the `hypotheses` table in `results.sqlite`. There are 59 tests, corrected together with the Holm method.
+
+**Result: 3 of the 59 tests pass the correction, all in hypothesis C (Gauquelin key sectors), and one of them, Urania, also meets the both-countries rule. It meets that rule by the narrowest possible margin.** Hypotheses A and B found nothing.
+
+## A. Pluto aspects to national charts: nothing
+
+None of the 27 tests comes close. The smallest p-values are India (2 of 3 charts, p = 0.012) and North Korea (3 of 6, p = 0.020), and with only 3 or 6 charts those mean nothing. The USA's Sibly chart gives z = 1.1 for natal Sun, −0.7 for Uranus and 1.1 for Neptune. The USSR's 1922 chart gives z = 0.5, 0.2 and 1.3. The alternative charts (USSR 1917, France 1792) don't change the picture.
+
+## B. Aspects to 11° Aquarius: nothing
+
+All 17 points fall within about one standard deviation of their controls (largest z = 1.8, for Icarus). The Ascendant and Midheaven are in aspect to 11° Aquarius in 9.8% and 9.2% of charts, against 9.2% and 8.7% expected.
+
+## C. Gauquelin key sectors: three pass the correction
+
+| Body | Real | Expected | z | Holm p | USA z (p) | USSR z (p) |
+|---|---|---|---|---|---|---|
+| Urania | 558 | 494 | 4.06 | 0.001 | 1.65 (0.04998) | 4.57 (0.000002) |
+| Neptune | 383 | 335 | 3.52 | 0.013 | 0.90 (0.19) | 3.94 (0.00004) |
+| Uranus | 407 | 362 | 3.14 | 0.049 | 1.12 (0.13) | 4.04 (0.00003) |
+
+The other 12 bodies, including Pluto, Bombig, Oppenheimer and Hiroshima, don't pass.
+
+The fixed rule also required the effect to show up in both USA and USSR charts, which I read as p < 0.05 in each.
+
+- **Neptune and Uranus fail that rule.** They are Soviet-only, like the step 3 scan results.
+- **Urania passes it.** Its USA p-value is 0.04998, which is 0.00002 under the line.
+
+### How seriously to take Urania
+
+**For it:**
+- The test was fixed in advance, it passed the correction for 59 tests, and it met the pass rule.
+- It isn't one test series. The excess (about 64 charts) is spread over many US and Soviet series, and no single series adds more than 8.
+- It isn't the control's known weakness for slow-moving bodies. I ran the same key-sector test on the 110 bodies that rise and set but that no hypothesis names: the other 54 asteroids, the Moon, Mercury to Saturn, and the 50 fixed stars. None reached z = 2.6 (`hypotheses_calibration.csv`; this check was added after seeing the results). Their z-scores have a spread of 1.11 rather than 1. Dividing by 1.11 still leaves Urania passing (z = 3.66, Holm p ≈ 0.007) and Neptune just passing (z = 3.17, Holm p ≈ 0.04).
+
+**Against it:**
+- The USA half of the rule passed with nothing to spare. One chart fewer and it would have failed.
+- The effect is small: Urania is in a key sector in 30.1% of charts against 26.7% expected.
+- In the USA charts, all of it is in the rising sectors (z = 3.4). In the culminating sectors the USA shows a deficit (z = −1.3). An astrological claim about "near the Ascendant and Midheaven" ought to show in both zones.
+- It comes almost entirely from 1958 to 1976, with nothing in the 1980s or 1990s.
+- Gauquelin's own results also passed tests of this kind, and the Mars effect still faded in later independent samples.
+
+**Verdict:** by the letter of the rule fixed in advance, Urania in Gauquelin's key sectors counts as supported. It's a small, narrow result that needs an independent sample before anyone should believe it, and every nuclear test there is has already been used. Pluto aspects to national charts and 11° Aquarius found nothing.

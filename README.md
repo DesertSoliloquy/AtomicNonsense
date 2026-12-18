@@ -11,6 +11,7 @@ Astrological chart data for every human-made nuclear fission event from 1945 to 
 | `data/csv/` | CSV copies of the calculated tables. `positions.csv.gz` is the large one (66 MB unzipped). |
 | `code/clean_events.py`, `code/build_workbook.py` | Step 1: clean the source spreadsheet. |
 | `code/compute_charts.py` | Step 2: compute the charts with the Swiss Ephemeris. |
+| `plan/hypotheses.md`, `code/test_hypotheses.py` | Step 3b: David's three hypotheses, fixed before testing, and their test. |
 | `code/test_effects.py`, `code/plot_effects.py` | Step 3: test for an astrological effect against time-shuffled control charts, and draw the figures. |
 | `data/analysis/` | Step 3 results: `EFFECTS_REPORT.md` (start here), `results.sqlite` with CSV copies, and `figures/`. |
 | `plan/asteroid-numbers.csv` | The 65 asteroids, their numbers and their ephemeris file names. |
