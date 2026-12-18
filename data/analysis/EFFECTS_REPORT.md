@@ -160,7 +160,7 @@ The fixed rule also required the effect to show up in both USA and USSR charts, 
 
 **For it:**
 - The test was fixed in advance, it passed the correction for 59 tests, and it met the pass rule.
-- It isn't one test series. The excess (about 64 charts) is spread over many US and Soviet series, and no single series adds more than 8.
+- It isn't one test series. The excess (about 64 charts) is spread over many US and Soviet series, and no single series adds more than about 8.
 - It isn't the control's known weakness for slow-moving bodies. I ran the same key-sector test on the 110 bodies that rise and set but that no hypothesis names: the other 54 asteroids, the Moon, Mercury to Saturn, and the 50 fixed stars. None reached z = 2.6 (`hypotheses_calibration.csv`; this check was added after seeing the results). Their z-scores have a spread of 1.11 rather than 1. Dividing by 1.11 still leaves Urania passing (z = 3.66, Holm p ≈ 0.007) and Neptune just passing (z = 3.17, Holm p ≈ 0.04).
 
 **Against it:**
