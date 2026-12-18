@@ -171,3 +171,21 @@ The fixed rule also required the effect to show up in both USA and USSR charts, 
 - Gauquelin's own results also passed tests of this kind, and the Mars effect still faded in later independent samples.
 
 **Verdict:** by the letter of the rule fixed in advance, Urania in Gauquelin's key sectors counts as supported. It's a small, narrow result that needs an independent sample before anyone should believe it, and every nuclear test there is has already been used. Pluto aspects to national charts and 11° Aquarius found nothing.
+
+### Why Urania's excess stops after 1976 (follow-up)
+
+| Charts | Count | Real | Expected | z |
+|---|---|---|---|---|
+| USA 1945–1962 | 290 | 76 | 75.3 | 0.1 |
+| USA 1963–1976 | 478 | 145 | 129.3 | 1.9 |
+| USA 1977–1992 | 225 | 61 | 58.1 | 0.5 |
+| USSR 1949–1962 | 98 | 50 | 29.1 | 5.2 |
+| USSR 1963–1976 | 218 | 75 | 54.7 | 3.7 |
+| USSR 1977–1990 | 246 | 59 | 59.2 | 0.0 |
+
+The excess is mostly Soviet and stops in both countries at the same time. Two human changes fall at that point:
+
+- The Threshold Test Ban Treaty's 150-kiloton limit, which both countries observed from 31 March 1976.
+- A change in Soviet timing. The median Soviet test moved from 4.0 to 2.7 hours after sunrise, close to the American median of 2.6. The American median before 1977 was 1.5.
+
+Urania's own motion didn't change. It is a main-belt asteroid on a 3.65-year orbit that repeats the same way throughout.
