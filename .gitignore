@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+ephe/
+*.se1
+data/charts.sqlite
+data/csv/positions.csv
+.venv/

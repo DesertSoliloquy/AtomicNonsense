@@ -1,0 +1,165 @@
+body_id,name,kind,swe_id,mpc_number,star_lookup,constellation,ephemeris_file,available,note
+1,Sun,luminary,0.0,,,,sepl_18/semo_18,1,
+2,Moon,luminary,1.0,,,,sepl_18/semo_18,1,
+3,Mercury,planet,2.0,,,,sepl_18/semo_18,1,
+4,Venus,planet,3.0,,,,sepl_18/semo_18,1,
+5,Mars,planet,4.0,,,,sepl_18/semo_18,1,
+6,Jupiter,planet,5.0,,,,sepl_18/semo_18,1,
+7,Saturn,planet,6.0,,,,sepl_18/semo_18,1,
+8,Uranus,planet,7.0,,,,sepl_18/semo_18,1,
+9,Neptune,planet,8.0,,,,sepl_18/semo_18,1,
+10,Pluto,planet,9.0,,,,sepl_18/semo_18,1,
+11,North Node (true),node,11.0,,,,sepl_18/semo_18,1,
+12,Black Moon Lilith (mean),lunar_apogee,12.0,,,,sepl_18/semo_18,1,
+13,Ascendant,angle,,,,,,1,
+14,Midheaven,angle,,,,,,1,
+15,Descendant,angle,,,,,,1,
+16,Imum Coeli,angle,,,,,,1,
+17,Vertex,angle,,,,,,1,
+18,South Node (true),node,,,,,,1,
+19,Ceres,asteroid,17.0,1.0,,,seas_18.se1,1,
+20,Pallas,asteroid,18.0,2.0,,,seas_18.se1,1,
+21,Juno,asteroid,19.0,3.0,,,seas_18.se1,1,
+22,Vesta,asteroid,20.0,4.0,,,seas_18.se1,1,
+23,Hygiea,asteroid,10010.0,10.0,,,se00010s.se1,1,
+24,Psyche,asteroid,10016.0,16.0,,,se00016s.se1,1,
+25,Eros,asteroid,10433.0,433.0,,,se00433s.se1,1,
+26,Lilith,asteroid,11181.0,1181.0,,,se01181s.se1,1,
+27,Chiron,asteroid,15.0,2060.0,,,seas_18.se1,1,
+28,Pholus,asteroid,16.0,5145.0,,,seas_18.se1,1,
+29,Nessus,asteroid,17066.0,7066.0,,,se07066s.se1,1,
+30,Chariklo,asteroid,20199.0,10199.0,,,se10199s.se1,1,
+31,Asbolus,asteroid,18405.0,8405.0,,,se08405s.se1,1,
+32,Hylonome,asteroid,20370.0,10370.0,,,se10370s.se1,1,
+33,Eris,asteroid,146199.0,136199.0,,,s136199s.se1,1,
+34,Sedna,asteroid,100377.0,90377.0,,,se90377s.se1,1,
+35,Haumea,asteroid,146108.0,136108.0,,,s136108s.se1,1,
+36,Makemake,asteroid,146472.0,136472.0,,,s136472s.se1,1,
+37,Orcus,asteroid,100482.0,90482.0,,,se90482s.se1,1,
+38,Ixion,asteroid,38978.0,28978.0,,,se28978s.se1,1,
+39,Quaoar,asteroid,60000.0,50000.0,,,se50000s.se1,1,
+40,Varuna,asteroid,30000.0,20000.0,,,se20000s.se1,1,
+41,Sappho,asteroid,10080.0,80.0,,,se00080s.se1,1,
+42,Aphrodite,asteroid,11388.0,1388.0,,,se01388s.se1,1,
+43,Apollo,asteroid,11862.0,1862.0,,,se01862s.se1,1,
+44,Medusa,asteroid,10149.0,149.0,,,se00149s.se1,1,
+45,Persephone,asteroid,10399.0,399.0,,,se00399s.se1,1,
+46,Astraea,asteroid,10005.0,5.0,,,se00005s.se1,1,
+47,Hebe,asteroid,10006.0,6.0,,,se00006s.se1,1,
+48,Hekate,asteroid,10100.0,100.0,,,se00100s.se1,1,
+49,Urania,asteroid,10030.0,30.0,,,se00030s.se1,1,
+50,Orpheus,asteroid,13361.0,3361.0,,,se03361s.se1,1,
+51,Echo,asteroid,10060.0,60.0,,,se00060s.se1,1,
+52,Narcissus,asteroid,47117.0,37117.0,,,se37117s.se1,1,
+53,Icarus,asteroid,11566.0,1566.0,,,se01566s.se1,1,
+54,Midas,asteroid,11981.0,1981.0,,,se01981s.se1,1,
+55,Amor,asteroid,11221.0,1221.0,,,se01221s.se1,1,
+56,Tyche,asteroid,10258.0,258.0,,,se00258s.se1,1,
+57,Fortuna,asteroid,10019.0,19.0,,,se00019s.se1,1,
+58,Abundantia,asteroid,10151.0,151.0,,,se00151.se1,1,
+59,Kleopatra,asteroid,10216.0,216.0,,,se00216s.se1,1,
+60,Charis,asteroid,10627.0,627.0,,,se00627s.se1,1,
+61,Europa,asteroid,10052.0,52.0,,,se00052s.se1,1,
+62,Fama,asteroid,10408.0,408.0,,,se00408s.se1,1,
+63,Karma,asteroid,13811.0,3811.0,,,se03811s.se1,1,
+64,Achilles,asteroid,10588.0,588.0,,,se00588s.se1,1,
+65,Hektor,asteroid,10624.0,624.0,,,se00624s.se1,1,
+66,Patroclus,asteroid,10617.0,617.0,,,se00617s.se1,1,
+67,Themis,asteroid,10024.0,24.0,,,se00024s.se1,1,
+68,Asclepius,asteroid,14581.0,4581.0,,,se04581s.se1,1,
+69,Oppenheimer,asteroid,77085.0,67085.0,,,se67085s.se1,1,
+70,Curie,asteroid,17000.0,7000.0,,,se07000s.se1,1,
+71,Bohr,asteroid,13948.0,3948.0,,,se03948s.se1,1,
+72,Fermi,asteroid,18103.0,8103.0,,,se08103s.se1,1,
+73,Einstein,asteroid,12001.0,2001.0,,,se02001s.se1,1,
+74,Meitner,asteroid,16999.0,6999.0,,,se06999s.se1,1,
+75,Hiroshima,asteroid,12247.0,2247.0,,,se02247s.se1,1,
+76,Chernoby,asteroid,31454.0,21454.0,,,se21454s.se1,1,
+77,Fukushima,asteroid,13915.0,3915.0,,,se03915s.se1,1,
+78,Alamosa,asteroid,12927.0,2927.0,,,se02927s.se1,1,
+79,Bombig,asteroid,110519.0,100519.0,,,s100519s.se1,1,
+80,BAM,asteroid,12031.0,2031.0,,,se02031s.se1,1,
+81,Chaos,asteroid,29521.0,19521.0,,,se19521s.se1,1,
+82,Typhon,asteroid,52355.0,42355.0,,,se42355s.se1,1,
+83,Phaethon,asteroid,13200.0,3200.0,,,se03200s.se1,1,
+84,Alpheratz,fixed_star,,,",alAnd",Andromeda,sefstars.txt,1,
+85,Baten Kaitos,fixed_star,,,",zeCet",Cetus,sefstars.txt,1,
+86,Sharatan,fixed_star,,,",beAri",Aries,sefstars.txt,1,
+87,Hamal,fixed_star,,,",alAri",Aries,sefstars.txt,1,
+88,Menkar,fixed_star,,,",alCet",Cetus,sefstars.txt,1,
+89,Mirfak,fixed_star,,,",alPer",Perseus,sefstars.txt,1,
+90,Alcyone,fixed_star,,,",etTau",Taurus,sefstars.txt,1,
+91,Algol,fixed_star,,,",bePer",Perseus,sefstars.txt,1,
+92,Aldebaran,fixed_star,,,",alTau",Taurus,sefstars.txt,1,
+93,Rigel,fixed_star,,,",beOri",Orion,sefstars.txt,1,
+94,Bellatrix,fixed_star,,,",gaOri",Orion,sefstars.txt,1,
+95,Capella,fixed_star,,,",alAur",Auriga,sefstars.txt,1,
+96,Alhena,fixed_star,,,",gaGem",Gemini,sefstars.txt,1,
+97,Polaris,fixed_star,,,",alUMi",Ursa Minor,sefstars.txt,1,
+98,Betelgeuse,fixed_star,,,",alOri",Orion,sefstars.txt,1,
+99,Sirius,fixed_star,,,",alCMa",Canis Major,sefstars.txt,1,
+100,Canopus,fixed_star,,,",alCar",Carina,sefstars.txt,1,
+101,Castor,fixed_star,,,",alGem",Gemini,sefstars.txt,1,
+102,Pollux,fixed_star,,,",beGem",Gemini,sefstars.txt,1,
+103,Procyon,fixed_star,,,",alCMi",Canis Minor,sefstars.txt,1,
+104,Praesepe,fixed_star,,,",M44",Cancer,sefstars.txt,1,
+105,Alphard,fixed_star,,,",alHya",Hydra,sefstars.txt,1,
+106,Al Jabbah,fixed_star,,,",etLeo",Leo,sefstars.txt,1,
+107,Regulus,fixed_star,,,",alLeo",Leo,sefstars.txt,1,
+108,Zosma,fixed_star,,,",deLeo",Leo,sefstars.txt,1,
+109,Denebola,fixed_star,,,",beLeo",Leo,sefstars.txt,1,
+110,Vindemiatrix,fixed_star,,,",epVir",Virgo,sefstars.txt,1,
+111,Algorab,fixed_star,,,",deCrv",Corvus,sefstars.txt,1,
+112,Spica,fixed_star,,,",alVir",Virgo,sefstars.txt,1,
+113,Arcturus,fixed_star,,,",alBoo",Bootes,sefstars.txt,1,
+114,Alphecca,fixed_star,,,",alCrB",Corona Borealis,sefstars.txt,1,
+115,Acrux,fixed_star,,,",alCru",Crux,sefstars.txt,1,
+116,Zubenelgenubi,fixed_star,,,",al-2Lib",Libra,sefstars.txt,1,
+117,Zubeneschamali,fixed_star,,,",beLib",Libra,sefstars.txt,1,
+118,Unukalhai,fixed_star,,,",alSer",Serpens,sefstars.txt,1,
+119,Antares,fixed_star,,,",alSco",Scorpius,sefstars.txt,1,
+120,Ras Alhague,fixed_star,,,",alOph",Ophiuchus,sefstars.txt,1,
+121,Lesath,fixed_star,,,",upSco",Scorpius,sefstars.txt,1,
+122,Shaula,fixed_star,,,",laSco",Scorpius,sefstars.txt,1,
+123,Kaus Australis,fixed_star,,,",epSgr",Sagittarius,sefstars.txt,1,
+124,Facies,fixed_star,,,",M22",Sagittarius,sefstars.txt,1,
+125,Nunki,fixed_star,,,",siSgr",Sagittarius,sefstars.txt,1,
+126,Vega,fixed_star,,,",alLyr",Lyra,sefstars.txt,1,
+127,Altair,fixed_star,,,",alAql",Aquila,sefstars.txt,1,
+128,Deneb Algedi,fixed_star,,,",deCap",Capricornus,sefstars.txt,1,
+129,Sadalmelik,fixed_star,,,",alAqr",Aquarius,sefstars.txt,1,
+130,Fomalhaut,fixed_star,,,",alPsA",Piscis Austrinus,sefstars.txt,1,
+131,Achernar,fixed_star,,,",alEri",Eridanus,sefstars.txt,1,
+132,Markab,fixed_star,,,",alPeg",Pegasus,sefstars.txt,1,
+133,Scheat,fixed_star,,,",bePeg",Pegasus,sefstars.txt,1,
+134,Part of Fortune,arabic_part,,,,,,1,David's list no. 1
+135,Part of Spirit,arabic_part,,,,,,1,David's list no. 2
+136,Part of Eros,arabic_part,,,,,,1,David's list no. 3
+137,Part of Necessity,arabic_part,,,,,,1,David's list no. 4
+138,Part of Courage,arabic_part,,,,,,1,David's list no. 5
+139,Part of Victory,arabic_part,,,,,,1,David's list no. 6
+140,Part of Nemesis,arabic_part,,,,,,1,David's list no. 7
+141,Part of Marriage,arabic_part,,,,,,1,David's list no. 15
+142,Part of Love,arabic_part,,,,,,1,David's list no. 16
+143,Part of Sex & Love,arabic_part,,,,,,1,David's list no. 17
+144,Part of Children,arabic_part,,,,,,1,David's list no. 18
+145,Part of Sons,arabic_part,,,,,,1,David's list no. 19
+146,Part of Daughters,arabic_part,,,,,,1,David's list no. 20
+147,Part of Father,arabic_part,,,,,,1,David's list no. 21
+148,Part of Mother,arabic_part,,,,,,1,David's list no. 22
+149,Part of Siblings,arabic_part,,,,,,1,David's list no. 23
+150,Part of Grandparents,arabic_part,,,,,,1,David's list no. 24
+151,Part of Ancestors,arabic_part,,,,,,1,David's list no. 25
+152,Part of Abundance in the Home,arabic_part,,,,,,1,David's list no. 26
+153,Part of Real Estate,arabic_part,,,,,,1,David's list no. 27
+154,Part of Substance / Possessions,arabic_part,,,,,,1,David's list no. 29
+155,Part of Profession / Vocation,arabic_part,,,,,,1,David's list no. 31
+156,Part of Fame,arabic_part,,,,,,1,David's list no. 32
+157,Part of Success,arabic_part,,,,,,1,David's list no. 33
+158,Part of Authority,arabic_part,,,,,,1,David's list no. 35
+159,Part of Trade / Commerce,arabic_part,,,,,,1,David's list no. 36
+160,Part of Reason & Sense,arabic_part,,,,,,1,David's list no. 37
+161,Part of Long Travels,arabic_part,,,,,,1,David's list no. 41
+162,Part of Sickness / Disease,arabic_part,,,,,,1,David's list no. 44
+163,Part of Death,arabic_part,,,,,,1,David's list no. 46
+164,Part of Secret Enemies,arabic_part,,,,,,1,David's list no. 50
