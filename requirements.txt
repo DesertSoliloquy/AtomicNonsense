@@ -2,3 +2,6 @@ pyswisseph>=2.10
 pandas>=2.0
 openpyxl
 xlrd
+numpy
+scipy
+matplotlib
